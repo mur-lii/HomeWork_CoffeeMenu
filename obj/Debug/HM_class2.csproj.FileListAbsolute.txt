@@ -1,0 +1,7 @@
+C:\Users\voler\Desktop\Лис\HM_class2\bin\Debug\HM_class2.exe.config
+C:\Users\voler\Desktop\Лис\HM_class2\bin\Debug\HM_class2.exe
+C:\Users\voler\Desktop\Лис\HM_class2\bin\Debug\HM_class2.pdb
+C:\Users\voler\Desktop\Лис\HM_class2\obj\Debug\HM_class2.csproj.AssemblyReference.cache
+C:\Users\voler\Desktop\Лис\HM_class2\obj\Debug\HM_class2.csproj.CoreCompileInputs.cache
+C:\Users\voler\Desktop\Лис\HM_class2\obj\Debug\HM_class2.exe
+C:\Users\voler\Desktop\Лис\HM_class2\obj\Debug\HM_class2.pdb
